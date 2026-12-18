@@ -2,6 +2,8 @@
 
 ## 4.1.1 (unreleased)
 
+- Add standalone interactive HTML prompt generator with 15 scenarios, context fields, live preview, copy and Markdown export.
+
 - Add step-by-step greenfield and brownfield usage guides, scenario workflows and sample prompts for all eight skills; link them from README.
 
 - Remove regional numbering and finance-specific formatting defaults from all seven synchronized standards copies.
