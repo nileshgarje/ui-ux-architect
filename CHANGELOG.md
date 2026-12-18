@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.1.1 (unreleased)
+
+- Remove regional numbering and finance-specific formatting defaults from all seven synchronized standards copies.
+- Establish region, industry, domain and technology neutrality; activate specialized patterns only from established context.
+- Update orchestration, interaction rules, Antigravity rules and public positioning.
+- Add context applicability guidance and preserve internationalization and data integrity principles.
+
 ## 4.1.0 (unreleased)
 
 - Introduce UXP (User Experience Powers) branding and using-uxp orchestration skill.
