@@ -13,6 +13,8 @@ Apply to every UI change. MUST is mandatory; SHOULD is a default; MAY is optiona
 - MUST enforce permissions outside the UI and communicate restrictions without leaking protected information.
 - MUST support applicable WCAG 2.2 AA criteria, responsive reflow, keyboard and touch. Test focus, contrast, zoom, screen reader behaviour and alternatives to drag gestures.
 - SHOULD establish a clear task hierarchy, consistent action placement, concise microcopy and minimal necessary inputs. Choose the simplest suitable component; do not add advanced features without a user need.
-- MUST distinguish missing data from zero, use correct units and scope, preserve canonical precision and keep related views consistent. Financial scale and fiscal presets are domain extensions, not universal requirements.
+- MUST distinguish missing data from zero, use correct units and scope, preserve canonical precision and keep related views consistent. Formatting, scaling and reporting periods must follow established data semantics and product requirements.
 - MUST test relevant happy paths, failures, interruptions, permissions and recovery. Report untested scenarios, blockers and exceptions; never claim tests ran when they did not.
 - Product-specific defaults may override SHOULD rules with rationale, but not applicable accessibility, security, privacy or integrity obligations.
+
+- MUST NOT assume geography, locale, industry, domain, device strategy or technology. Activate specialized patterns only when supported by user tasks and product requirements; preserve existing conventions when unknown.
