@@ -11,7 +11,7 @@ Audit an existing repository against technology-independent interaction standard
 ## Default behavior
 - **Read-only.** Do not edit source code, install dependencies, launch external services, change configuration or submit issues/PRs without explicit authorization.
 - Begin with repository discovery: README, manifest(s), routes, layouts, components, design tokens/styles, forms, API integration, tests and relevant documentation. Use available filesystem/repository tools. Do not assume permission to access another repository or private deployment.
-- Read the [audit methodology](references/audit-methodology.md), [report template](references/report-template.md) and relevant [universal standards](../ui-ux-architect/references/standards.md). If shared files are unavailable after installation, follow the self-contained checklist in the methodology; do not silently assume files exist outside this skill.
+- Read the [audit methodology](references/audit-methodology.md), [report template](references/report-template.md) and relevant [universal standards](references/standards.md). The auditor includes its own local standards reference so it works when installed independently.
 - Establish the actual scope (repository, branch/commit, representative journeys, file types, restrictions). Sample broadly; prioritize core workflows and risky actions. State exclusions and sampling limitations.
 - Evaluate **actual code paths and rendered UI** separately. Never claim a keyboard, screen-reader, breakpoint, network-error or performance test was run from static code inspection alone.
 - Protect privacy. Do not put secrets, tokens, customer data or unnecessary source dumps into reports. Cite repository-relative paths with lines or stable commit permalinks where possible.
