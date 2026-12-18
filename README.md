@@ -106,6 +106,36 @@ Plan requirements → establish design system → design and implement → audit
 
 Planning and audits do not authorize implementation. Remediation requires approved scope. Testing must distinguish actual execution from static inspection.
 
+## How to use UXP — step by step
+
+1. Open your project directory and run the installation command above.
+2. Select using-uxp and the required specialist skills (all eight for the complete suite).
+3. Open your coding agent and confirm skill discovery.
+4. Provide requirements, repository scope, existing conventions, constraints and authorization.
+5. Invoke using-uxp or a specific skill using the examples below.
+6. Review plans or audit reports before authorizing changes; verify actual test evidence before completion.
+
+### Choose your workflow
+
+| Scenario | Recommended sequence | Starter prompt |
+| --- | --- | --- |
+| New application | Planner → Design System (if needed) → Architect → Auditor → Remediator (approved findings) → Tester | Use using-uxp to plan a new application from these requirements. Stop for approval before implementation. |
+| Existing application | Auditor → Accessibility Auditor (as relevant) → Planner → Remediator → Tester | Use using-uxp to audit this repository read-only and propose prioritized improvements. |
+| New feature | Planner → Architect → Tester | Plan [feature] using existing conventions, then implement only the approved scope. |
+| Redesign | Auditor → Planner → Architect → Tester | Review [screen] and propose a redesign preserving existing behavior. |
+| Design system | Design System Architect → Architect → Tester | Define compatible tokens and component contracts; no implementation until approved. |
+| Accessibility audit | Accessibility Auditor | Evaluate [journeys] against applicable WCAG 2.2 AA criteria and report evidence. |
+| Approved fixes | Remediator → Tester | Fix approved findings [IDs] only and verify regressions. |
+| Release assessment | Tester → Auditor as needed | Assess [scope] against agreed acceptance criteria and report blockers. |
+| Minor UI change | Architect → Focused verification | Make [requested change] and verify affected behavior without expanding scope. |
+
+### Detailed guides
+
+- [Step-by-step usage guide](docs/usage-guide.md): greenfield, brownfield, design-only, audits, migrations, responsive, localization, forms, data views and release assessment.
+- [Sample prompt library](docs/sample-prompts.md): all eight skills, reusable request template and follow-up prompts.
+
+The sequences are recommendations, not automatic execution. Adapt to risk, available skills and authorization. Reports are illustrative deliverables, not evidence of completed tests.
+
 ## Why use these skills?
 
 AI-generated interfaces can look polished while missing loading states, keyboard navigation, validation, permissions, error recovery or real business workflows. This skill helps agents consider the complete user experience, not just the happy path.
