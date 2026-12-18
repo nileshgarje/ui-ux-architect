@@ -1,6 +1,6 @@
 ---
 name: ui-ux-architect
-description: Design, implement, audit and improve web application UI/UX and frontend architecture. Use for interaction design, design systems, enterprise SaaS, ERP, CRM, admin panels, dashboards, forms, data tables, navigation, responsive layouts, accessibility (WCAG, a11y), usability reviews, CRUD workflows, error recovery and UX acceptance testing. Framework-independent; reuse existing components and preserve business logic.
+description: Design, implement, audit and improve web application UI/UX and frontend architecture. Use for interaction design, design systems, web applications across industries, forms, data tables, navigation, responsive layouts, accessibility (WCAG, a11y), usability reviews, CRUD workflows, error recovery and UX acceptance testing. Framework-independent; reuse existing components and preserve business logic.
 ---
 
 # UI/UX architect
@@ -28,3 +28,6 @@ For design: task flow, page anatomy, component rationale, state/action matrix, a
 - [Design](references/workflows/ui-ux-design.md)
 - [Review](references/workflows/ui-ux-review.md)
 - [Acceptance](references/workflows/ui-ux-acceptance.md)
+
+## Context neutrality
+Establish product context from evidence. Do not assume a region, industry, domain, technology or business workflow. Apply specialized patterns only where relevant; mark inapplicable checks accordingly.
