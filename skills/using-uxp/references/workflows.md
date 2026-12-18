@@ -11,7 +11,7 @@
 | Release assessment | ui-ux-tester; ui-ux-auditor for unresolved UX risks |
 | Minor UI edit | ui-ux-architect → focused verification |
 
-Arrows describe recommended handoffs, not automatic execution. Stop at the user's authorization boundary. Reuse existing plans and reports. Iterate when evidence invalidates a decision.
+Use [context and specialization](context.md) to determine applicability before routing. Arrows describe recommended handoffs, not automatic execution. Stop at the user's authorization boundary. Reuse existing plans and reports. Iterate when evidence invalidates a decision.
 
 ## Gates
 | Gate | Evidence required when applicable |
