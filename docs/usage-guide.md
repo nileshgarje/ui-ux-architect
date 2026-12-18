@@ -2,6 +2,10 @@
 
 All examples are illustrative, region-, industry-, domain- and technology-neutral. Replace bracketed placeholders with actual requirements. UXP does not grant tool access or permission to modify a repository.
 
+## Interactive prompt generator
+
+Open [prompt-generator.html](prompt-generator.html) locally in a browser after downloading it. Select a scenario, enter requirements, scope, constraints and authorization, then copy or save the generated prompt. GitHub Pages can host the same standalone file.
+
 ## 1. Install and start
 
 1. Open a terminal in your application repository (or intended new project directory). Ensure Node.js/npm and an Agent Skills-compatible host are available.
