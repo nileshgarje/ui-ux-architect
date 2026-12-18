@@ -1,6 +1,6 @@
 ---
 name: ui-ux-architect
-description: Design, implement, audit or improve technology-independent web application UI, interaction patterns, forms, tables, dashboards, navigation, accessibility and workflows. Use for new screens, redesigns, component selection and UX reviews.
+description: Design, implement, audit and improve web application UI/UX and frontend architecture. Use for interaction design, design systems, enterprise SaaS, ERP, CRM, admin panels, dashboards, forms, data tables, navigation, responsive layouts, accessibility (WCAG, a11y), usability reviews, CRUD workflows, error recovery and UX acceptance testing. Framework-independent; reuse existing components and preserve business logic.
 ---
 
 # UI/UX architect
