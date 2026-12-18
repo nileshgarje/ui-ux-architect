@@ -1,15 +1,39 @@
-# UI/UX Engineering Suite — 7 Agent Skills for AI Coding Agents
+# UXP — User Experience Powers
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/nileshgarje/ui-ux-architect)](https://github.com/nileshgarje/ui-ux-architect/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/nileshgarje/ui-ux-architect)](https://github.com/nileshgarje/ui-ux-architect/issues)
 [![Agent Skills](https://img.shields.io/badge/Agent-Skills-555555)](https://agentskills.io/)
 
-**Build usable, accessible, consistent web applications with AI.**
+**The skills-first UI/UX engineering framework for AI coding agents.**
+
+Plan · Design · Build · Audit · Fix · Verify
+
+UXP coordinates seven specialist skills through `using-uxp`, a lightweight orchestration entry point. Inspired by composable engineering workflows such as [Superpowers](https://github.com/obra/superpowers), UXP focuses on user experience engineering and complements existing development methodologies.
 
 Open-source, framework-independent **UI/UX engineering agent skills** for AI coding agents. Design accessible web interfaces, review existing codebases, identify usability and accessibility issues, and generate actionable Markdown audit reports with code evidence, severity and acceptance criteria.
 
 Designed for SaaS products, ERP and CRM applications, admin panels, dashboards, business software and data-intensive web applications.
+
+## Quick start with UXP
+
+```bash
+npx skills add nileshgarje/ui-ux-architect
+```
+
+Select `using-uxp` and the specialist skills you need. Then ask your agent: **Use using-uxp to plan, design and verify this feature.**
+
+For the orchestration skill alone:
+
+```bash
+npx skills add nileshgarje/ui-ux-architect --skill using-uxp
+```
+
+The orchestrator routes work through available skills, scales effort to risk, respects authorization and records quality gate evidence. It includes a fallback when specialists are missing. Automatic activation depends on the host; no executable hooks or native plugins are included in this milestone.
+
+- [Orchestration skill](skills/using-uxp/SKILL.md)
+- [Routing and quality gates](skills/using-uxp/references/workflows.md)
+- [Workflow handoff template](skills/using-uxp/references/handoff.md)
 
 ## Install the skills
 
@@ -45,10 +69,11 @@ For global installation append `-g` to the command. Check available options usin
 
 The repository follows the Agent Skills directory convention. End-to-end CLI installation and individual agent compatibility have not yet been verified.
 
-## Seven skills — v4.0 development milestone
+## Eight skills — v4.1 development milestone
 
 | Skill | Purpose | Deliverable |
 | --- | --- | --- |
+| [using-uxp](skills/using-uxp/SKILL.md) | Orchestration and quality gates | Workflow handoff |
 | [ui-ux-architect](skills/ui-ux-architect/SKILL.md) | Design and implementation | Working interfaces |
 | [ui-ux-auditor](skills/ui-ux-auditor/SKILL.md) | Repository UX audit | UI_UX_AUDIT_REPORT.md |
 | [ui-ux-planner](skills/ui-ux-planner/SKILL.md) | Requirements, journeys, screen specifications | [UI_UX_SPECIFICATION.md template](skills/ui-ux-planner/references/template.md) |
@@ -134,7 +159,7 @@ AI-generated interfaces can look polished while missing loading states, keyboard
 
 ## Framework and agent compatibility
 
-All seven skills are independent of Angular, React, Vue, Svelte, Next.js, Tailwind CSS, shadcn/ui, Material UI and other frontend frameworks or component libraries. It does not require replacing your existing design system.
+All eight skills are independent of Angular, React, Vue, Svelte, Next.js, Tailwind CSS, shadcn/ui, Material UI and other frontend frameworks or component libraries. It does not require replacing your existing design system.
 
 Intended for Agent Skills-compatible coding assistants such as Claude Code, Codex, Cursor and other agents supported by the Skills CLI. These are intended usage targets, not a tested compatibility matrix.
 
