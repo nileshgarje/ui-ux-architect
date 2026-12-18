@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Generate context-aware UI/UX prompts for AI coding agents using UXP.">
+<title>UXP Prompt Generator</title>
+<style>
+:root{color-scheme:light dark;--bg:oklch(97% .008 250);--panel:oklch(100% 0 0);--ink:oklch(23% .025 250);--muted:oklch(45% .025 250);--line:oklch(85% .015 250);--accent:oklch(39% .12 155);--on: white}
+@media(prefers-color-scheme:dark){:root{--bg:oklch(17% .015 250);--panel:oklch(23% .018 250);--ink:oklch(95% .01 250);--muted:oklch(76% .02 250);--line:oklch(40% .02 250);--accent:oklch(78% .15 145);--on:oklch(20% .02 250)}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:clamp(16px,4vw,48px)}header{margin-bottom:24px}h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:8px 0}h2{font-size:1.2rem;margin:0 0 16px}p{color:var(--muted)}a{color:var(--accent)}.brand{font-weight:800;letter-spacing:.12em;color:var(--accent)}.layout{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;min-width:0}label{display:block;font-weight:600;margin:16px 0 6px}textarea,select,input,button{font:inherit}textarea,select,input{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--panel);color:var(--ink)}textarea{resize:vertical;min-height:80px}#output{min-height:440px;font-family:ui-monospace,monospace;font-size:.88rem}button{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--panel);color:var(--ink);cursor:pointer;min-height:44px}button.primary{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:650}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.hint{font-size:.875rem;color:var(--muted)}#status{min-height:1.5em;color:var(--accent)}@media(max-width:760px){.layout{grid-template-columns:1fr}.panel{padding:16px}#output{min-height:320px}}
+</style>
+</head><body><main>
+<header><div class="brand">UXP / USER EXPERIENCE POWERS</div><h1>Universal prompt generator</h1><p>Build a context-aware request for your AI coding agent. No account, server or external scripts required.</p><a href="https://github.com/nileshgarje/ui-ux-architect">GitHub repository</a> · <a href="https://github.com/nileshgarje/ui-ux-architect/blob/develop/docs/usage-guide.md">Usage guide</a></header>
+<div class="layout"><section class="panel" aria-labelledby="setup"><h2 id="setup">1. Configure your request</h2>
+<form id="form">
+<label for="scenario">Scenario</label><select id="scenario"></select>
+<p class="hint" id="route"></p>
+<label for="goal">Goal or requirement</label><textarea id="goal" placeholder="What should the agent accomplish?"></textarea>
+<label for="context">Application context</label><textarea id="context" placeholder="Users, tasks, repository, requirements, supported locales and devices"></textarea>
+<label for="constraints">Constraints</label><textarea id="constraints" placeholder="Existing stack, business rules, design system, privacy and accessibility"></textarea>
+<label for="scope">Scope / repository revision</label><input id="scope" placeholder="Routes, components, paths or revision">
+<label for="auth">Authorization</label><select id="auth"><option>Planning and review only</option><option>Read-only audit</option><option>Implement explicitly approved scope</option><option>Implement requested scope and execute authorized tests</option></select>
+<label for="verify">Verification and output</label><textarea id="verify" placeholder="Acceptance criteria, available test tools, report destination"></textarea>
+<div class="actions"><button type="button" id="example">Load example</button><button type="reset">Reset</button></div></form></section>
+<section class="panel" aria-labelledby="result"><h2 id="result">2. Copy your generated prompt</h2><label for="output" class="hint">Generated text (read-only)</label><textarea id="output" readonly spellcheck="false"></textarea><div class="actions"><button type="button" class="primary" id="copy">Copy prompt</button><button type="button" id="download">Save as Markdown</button></div><p id="status" role="status"></p><p class="hint">Paste the prompt into your coding agent after installing the relevant UXP skills. Routing is advisory; actual execution depends on installed skills, tools and authorization. Inputs stay in this page; no network requests are made by the generator.</p></section></div>
+<p class="hint">Install: <code>npx skills add nileshgarje/ui-ux-architect</code></p>
+</main><script>
+"use strict";
+const scenarios=[
+["New application","Planner → Design System (if needed) → Architect → Tester","Plan a new application from supplied requirements, with user journeys, screen specifications and acceptance criteria."],
+["Existing application","Auditor → Planner → Remediator (approved) → Tester","Audit the existing application and propose prioritized improvements with evidence."],
+["New feature","Planner → Architect → Tester","Plan a new feature that fits existing conventions and preserves contracts."],
+["UI redesign","Auditor → Planner → Architect → Tester","Review an existing screen and propose a redesign that improves task completion."],
+["Design only","Planner → Architect","Specify page structure, components, interaction states and accessibility without editing source."],
+["Design system","Design System Architect → Architect (approved) → Tester","Inventory existing components and propose semantic tokens and reusable contracts."],
+["UI/UX audit","Auditor","Audit selected journeys read-only with evidence, severity and acceptance criteria."],
+["Accessibility audit","Accessibility Auditor","Evaluate applicable WCAG 2.2 AA criteria and distinguish static and runtime evidence."],
+["Remediation","Remediator → Tester","Validate and fix only approved audit findings; preserve business logic."],
+["Responsive design","Architect → Tester","Improve supported viewport and input-mode behavior without hiding essential functions."],
+["Localization","Auditor → Architect → Tester","Review actual supported locales, text expansion, direction and formatting."],
+["Forms and recovery","Auditor → Architect → Tester","Review labels, validation, input preservation and failure recovery."],
+["Search and data views","Architect → Tester","Review applicable search, filtering, selection and loading states."],
+["Testing and release readiness","Tester → Auditor as needed","Verify agreed acceptance criteria and report failures, blockers and untested cases."],
+["Small UI change","Architect → Focused verification","Make a narrowly scoped UI improvement and verify affected behavior."]
+];
+const $=id=>document.getElementById(id);
+for(const [name] of scenarios){const o=document.createElement("option");o.value=name;o.textContent=name;$("scenario").append(o)}
+function generate(){const s=scenarios.find(x=>x[0]===$("scenario").value)||scenarios[0];$("route").textContent="Suggested route: "+s[1];const v=(id,fallback)=>$(id).value.trim()||fallback;$("output").value=[
+"Use using-uxp to coordinate the following task.","Scenario: "+s[0],"Goal: "+v("goal","[Describe the desired outcome]"),"Application context: "+v("context","Inspect available requirements and repository conventions."),"Scope: "+v("scope","Establish scope from supplied requirements; do not expand it without approval."),"Constraints: "+v("constraints","Preserve existing business logic and technology conventions. Do not assume regional or domain requirements."),"Authorization: "+$("auth").value,"Verification and output: "+v("verify","Report acceptance criteria, actual evidence and untested cases; return reports inline unless a destination is requested."),"Select the smallest appropriate workflow and relevant installed specialist skills. Suggested route: "+s[1]+". Adapt to scope and authorization; missing skills must be disclosed.","Cover applicable interaction states, accessibility and acceptance criteria. Report artifacts, evidence, quality gate results, assumptions, blockers and residual risks. Do not install dependencies, commit, push or deploy without authorization."
+].join("\n\n");$("status").textContent=""}
+$("form").addEventListener("input",generate);$("form").addEventListener("change",generate);$("form").addEventListener("submit",e=>e.preventDefault());$("form").addEventListener("reset",()=>setTimeout(generate,0));
+$("example").addEventListener("click",()=>{const s=scenarios.find(x=>x[0]===$("scenario").value);$("goal").value=s[2];$("context").value="Use the supplied requirements and repository evidence. Identify actual users, tasks and supported environments.";$("constraints").value="Preserve existing contracts and conventions. Apply specialized patterns only when relevant.";$("scope").value="Agreed screens and affected components only";$("verify").value="Report acceptance criteria, evidence, limitations and next actions.";$("auth").selectedIndex=0;generate();$("status").textContent="Example loaded. Review authorization before copying."});
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("output").value);$("status").textContent="Prompt copied."}catch{$("output").focus();$("output").select();$("status").textContent="Clipboard unavailable. Press Ctrl+C or Command+C to copy the selected text."}});
+$("download").addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([$("output").value],{type:"text/markdown;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="UXP_PROMPT.md";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$("status").textContent="Markdown download requested."});generate();
+</script></body></html>
