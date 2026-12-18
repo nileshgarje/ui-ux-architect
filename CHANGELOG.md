@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.1.0 (unreleased)
+
+- Introduce UXP (User Experience Powers) branding and using-uxp orchestration skill.
+- Add intent routing, authorization boundaries, quality gates, standalone fallback and handoff template.
+- Retain seven existing specialist skills and existing repository URL.
+- Native plugins, automatic hooks and live behavioral testing remain future work.
+
 ## 4.0.0 (unreleased)
 
 - Add five standalone skills: ui-ux-planner, design-system-architect, accessibility-auditor, ui-ux-remediator and ui-ux-tester.
