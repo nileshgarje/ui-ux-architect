@@ -1,6 +1,6 @@
 ---
 name: ui-ux-auditor
-description: Audit an existing web application repository and generate a prioritized, evidence-based UI UX and accessibility audit report. Use when asked to review a codebase, repo, frontend, dashboard, SaaS app, ERP, CRM or admin panel for usability, interaction completeness, design consistency, navigation, forms, tables, WCAG accessibility, responsive behavior, loading and error states, and implementation risks. Perform a read-only audit unless fixes are explicitly requested.
+description: Audit an existing web application repository and generate a prioritized, evidence-based UI UX and accessibility audit report. Use when asked to review a codebase, repo, frontend or web application across industries for usability, interaction completeness, design consistency, navigation, forms, tables, WCAG accessibility, responsive behavior, loading and error states, and implementation risks. Perform a read-only audit unless fixes are explicitly requested.
 ---
 
 # UI/UX Repository Auditor
@@ -39,3 +39,6 @@ Each finding must contain an ID, severity, confidence, status, affected path/scr
 - [Report template](references/report-template.md)
 - [How to scope a repository audit](references/repository-intake.md)
 - Related skill (optional when installed): `ui-ux-architect`
+
+## Context neutrality
+Establish product context from evidence. Do not assume a region, industry, domain, technology or business workflow. Apply specialized patterns only where relevant; mark inapplicable checks accordingly.
