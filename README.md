@@ -1,4 +1,4 @@
-# UI/UX Architect & Auditor — Agent Skills for AI Coding Agents
+# UI/UX Engineering Suite — 7 Agent Skills for AI Coding Agents
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/nileshgarje/ui-ux-architect)](https://github.com/nileshgarje/ui-ux-architect/stargazers)
@@ -7,13 +7,13 @@
 
 **Build usable, accessible, consistent web applications with AI.**
 
-Open-source, framework-independent **UI/UX architect and repository auditor agent skills** for AI coding agents. Design accessible web interfaces, review existing codebases, identify usability and accessibility issues, and generate actionable Markdown audit reports with code evidence, severity and acceptance criteria.
+Open-source, framework-independent **UI/UX engineering agent skills** for AI coding agents. Design accessible web interfaces, review existing codebases, identify usability and accessibility issues, and generate actionable Markdown audit reports with code evidence, severity and acceptance criteria.
 
 Designed for SaaS products, ERP and CRM applications, admin panels, dashboards, business software and data-intensive web applications.
 
 ## Install the skills
 
-Install either skill directly from GitHub with the [Skills CLI](https://github.com/vercel-labs/skills).
+Install any skill directly from GitHub with the [Skills CLI](https://github.com/vercel-labs/skills).
 
 **UI/UX design and implementation:**
 
@@ -27,7 +27,7 @@ npx skills add nileshgarje/ui-ux-architect --skill ui-ux-architect
 npx skills add nileshgarje/ui-ux-architect --skill ui-ux-auditor
 ```
 
-**Install both:**
+**Select skills from the suite:**
 
 ```bash
 npx skills add nileshgarje/ui-ux-architect
@@ -44,6 +44,42 @@ For global installation append `-g` to the command. Check available options usin
 > Use ui-ux-auditor to inspect the existing repository read-only and create UI_UX_AUDIT_REPORT.md, including verified strengths, findings with code paths and lines, risk severity, remediation, acceptance criteria and untested scenarios.
 
 The repository follows the Agent Skills directory convention. End-to-end CLI installation and individual agent compatibility have not yet been verified.
+
+## Seven skills — v4.0 development milestone
+
+| Skill | Purpose | Deliverable |
+| --- | --- | --- |
+| [ui-ux-architect](skills/ui-ux-architect/SKILL.md) | Design and implementation | Working interfaces |
+| [ui-ux-auditor](skills/ui-ux-auditor/SKILL.md) | Repository UX audit | UI_UX_AUDIT_REPORT.md |
+| [ui-ux-planner](skills/ui-ux-planner/SKILL.md) | Requirements, journeys, screen specifications | [UI_UX_SPECIFICATION.md template](skills/ui-ux-planner/references/template.md) |
+| [design-system-architect](skills/design-system-architect/SKILL.md) | Tokens, themes, components and governance | [DESIGN_SYSTEM_SPECIFICATION.md template](skills/design-system-architect/references/template.md) |
+| [accessibility-auditor](skills/accessibility-auditor/SKILL.md) | WCAG 2.2 AA evidence-based evaluation | [ACCESSIBILITY_AUDIT_REPORT.md template](skills/accessibility-auditor/references/template.md) |
+| [ui-ux-remediator](skills/ui-ux-remediator/SKILL.md) | Approved fixes and regression verification | [UI_UX_REMEDIATION_REPORT.md template](skills/ui-ux-remediator/references/template.md) |
+| [ui-ux-tester](skills/ui-ux-tester/SKILL.md) | Interaction, visual regression and acceptance testing | [UI_UX_TEST_REPORT.md template](skills/ui-ux-tester/references/template.md) |
+
+Install a specific skill:
+
+```bash
+npx skills add nileshgarje/ui-ux-architect --skill ui-ux-planner
+npx skills add nileshgarje/ui-ux-architect --skill design-system-architect
+npx skills add nileshgarje/ui-ux-architect --skill accessibility-auditor
+npx skills add nileshgarje/ui-ux-architect --skill ui-ux-remediator
+npx skills add nileshgarje/ui-ux-architect --skill ui-ux-tester
+```
+
+Each skill includes local standards and can be installed independently. For all skills, use the Skills CLI selection prompt or check your CLI version's all-skills option.
+
+## Engineering lifecycle
+
+Plan requirements → establish design system → design and implement → audit UX and accessibility → remediate approved findings → test and verify.
+
+- Planner: “Turn these requirements into screen specifications, action/state matrices and traceable acceptance criteria.”
+- Design system architect: “Inventory existing tokens and components; propose a compatible semantic token system and migration plan.”
+- Accessibility auditor: “Evaluate representative complete journeys against WCAG 2.2 AA; distinguish static evidence from actual assistive technology tests.”
+- Remediator: “Implement the approved audit findings, preserve business logic, and report regression checks and residual risks.”
+- Tester: “Execute available acceptance tests for core workflows, keyboard interaction and responsive behavior; report failures and untested cases.”
+
+Planning and audits do not authorize implementation. Remediation requires approved scope. Testing must distinguish actual execution from static inspection.
 
 ## Why use these skills?
 
@@ -67,7 +103,7 @@ AI-generated interfaces can look polished while missing loading states, keyboard
 | AI agent workflows | Design and implementation, UX review, acceptance verification |
 | Repository UX auditing | Read-only code inspection, scoped coverage, evidence-linked findings, severity/confidence, audit report templates |
 
-## Explore both skills
+## Explore foundation skills
 
 | Resource | Description |
 | --- | --- |
@@ -98,7 +134,7 @@ AI-generated interfaces can look polished while missing loading states, keyboard
 
 ## Framework and agent compatibility
 
-Both skills are independent of Angular, React, Vue, Svelte, Next.js, Tailwind CSS, shadcn/ui, Material UI and other frontend frameworks or component libraries. It does not require replacing your existing design system.
+All seven skills are independent of Angular, React, Vue, Svelte, Next.js, Tailwind CSS, shadcn/ui, Material UI and other frontend frameworks or component libraries. It does not require replacing your existing design system.
 
 Intended for Agent Skills-compatible coding assistants such as Claude Code, Codex, Cursor and other agents supported by the Skills CLI. These are intended usage targets, not a tested compatibility matrix.
 
@@ -114,7 +150,7 @@ See the [report format](skills/ui-ux-auditor/references/report-template.md) and 
 
 ## Design principles and references
 
-The skill draws on enterprise design guidance including Clarity, WCAG, WAI-ARIA Authoring Practices and usability heuristics. It does not copy a design system's visual identity or require its implementation APIs. See [source notes](skills/ui-ux-architect/references/sources.md).
+The suite draws on enterprise design guidance including Clarity, WCAG, WAI-ARIA Authoring Practices and usability heuristics. It does not copy a design system's visual identity or require its implementation APIs. See [source notes](skills/ui-ux-architect/references/sources.md).
 
 ## Contributing
 
