@@ -2,6 +2,8 @@
 
 ## 4.1.1 (unreleased)
 
+- Add step-by-step greenfield and brownfield usage guides, scenario workflows and sample prompts for all eight skills; link them from README.
+
 - Remove regional numbering and finance-specific formatting defaults from all seven synchronized standards copies.
 - Establish region, industry, domain and technology neutrality; activate specialized patterns only from established context.
 - Update orchestration, interaction rules, Antigravity rules and public positioning.
