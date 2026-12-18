@@ -13,7 +13,7 @@ UXP coordinates seven specialist skills through `using-uxp`, a lightweight orche
 
 Open-source, framework-independent **UI/UX engineering agent skills** for AI coding agents. Design accessible web interfaces, review existing codebases, identify usability and accessibility issues, and generate actionable Markdown audit reports with code evidence, severity and acceptance criteria.
 
-Designed for SaaS products, ERP and CRM applications, admin panels, dashboards, business software and data-intensive web applications.
+Designed for web applications across regions, industries, audiences and technology stacks. Specialized patterns are conditional on established product requirements, not default features.
 
 ## Quick start with UXP
 
@@ -123,7 +123,7 @@ AI-generated interfaces can look polished while missing loading states, keyboard
 | Interaction design | Action hierarchy, loading, empty states, notifications, errors, undo, confirmations |
 | Design system patterns | Forms, comboboxes, data grids, master-detail views, drawers, dialogs, trees, wizards |
 | Accessibility (a11y) | WCAG 2.2 AA baseline, keyboard interaction, focus, contrast and accessible semantics |
-| Enterprise UX | CRUD, approvals, bulk operations, reporting, filters, concurrency and permissions |
+| Context-specific UX | Applicable record operations, workflows, bulk actions, reporting, filters, concurrency and permissions |
 | Frontend quality | Performance, resilience, localization, personalization and usability testing |
 | AI agent workflows | Design and implementation, UX review, acceptance verification |
 | Repository UX auditing | Read-only code inspection, scoped coverage, evidence-linked findings, severity/confidence, audit report templates |
@@ -147,7 +147,7 @@ AI-generated interfaces can look polished while missing loading states, keyboard
 
 ## Example prompts
 
-**Design a dashboard:** “Use ui-ux-architect to design an enterprise analytics dashboard with meaningful filters, accessible charts, loading and empty states.”
+**Design a dashboard:** “Use ui-ux-architect to design an analytics dashboard with meaningful filters, accessible charts, loading and empty states.”
 
 **Improve a form:** “Review this form for validation timing, error recovery, keyboard accessibility and unnecessary fields. Preserve existing business logic.”
 
@@ -179,8 +179,11 @@ The suite draws on enterprise design guidance including Clarity, WCAG, WAI-ARIA 
 
 ## Contributing
 
-Suggestions for interaction patterns, repository audit methods, accessibility improvements, enterprise UX and testable acceptance criteria are welcome. Open an [issue](https://github.com/nileshgarje/ui-ux-architect/issues/new) or see [CONTRIBUTING.md](CONTRIBUTING.md). If the skill helps your project, consider starring the repository.
+Suggestions for interaction patterns, repository audit methods, accessibility improvements, context-specific UX and testable acceptance criteria are welcome. Open an [issue](https://github.com/nileshgarje/ui-ux-architect/issues/new) or see [CONTRIBUTING.md](CONTRIBUTING.md). If the skill helps your project, consider starring the repository.
 
 ## License
 
 [MIT License](LICENSE). See [CHANGELOG.md](CHANGELOG.md) for version history.
+
+## Universal core and context-aware specialization
+UXP does not prescribe any country, locale, currency, industry, business model, framework or component library. Use existing conventions and established requirements; activate specialized guidance only when relevant. See [context and specialization](skills/using-uxp/references/context.md). WCAG 2.2 AA remains a proposed accessibility baseline, not a jurisdiction-specific legal determination.
