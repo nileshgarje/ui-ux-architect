@@ -15,6 +15,12 @@ Open-source, framework-independent **UI/UX engineering agent skills** for AI cod
 
 Designed for web applications across regions, industries, audiences and technology stacks. Specialized patterns are conditional on established product requirements, not default features.
 
+## Interactive UXP prompt generator
+
+[View the standalone HTML generator](docs/prompt-generator.html) or [download the HTML source](https://raw.githubusercontent.com/nileshgarje/ui-ux-architect/develop/docs/prompt-generator.html) (save as `prompt-generator.html` and open in a browser).
+
+Choose from 15 scenarios, enter context and authorization, preview a generated prompt, copy it or save it as Markdown. No backend or external dependencies. GitHub's file viewer displays source; to run online, enable GitHub Pages for the develop branch and /docs folder. The expected Pages URL is https://nileshgarje.github.io/ui-ux-architect/prompt-generator.html once deployed; hosting has not been verified.
+
 ## Quick start with UXP
 
 ```bash
