@@ -8,7 +8,7 @@ description: Route web application UI UX work through User Experience Powers (UX
 UXP is a skills-first UI/UX engineering methodology. This entry point coordinates specialist skills; it is not an executable hook or permission grant.
 
 ## Start
-1. Identify user intent, scope, existing repository conventions, available tools, and whether the user authorized planning, inspection, implementation or testing.
+1. Identify user intent, scope, audience, tasks, supported locales, domain, devices, risk, existing technology and repository conventions from evidence, along with available tools and authorization. Do not infer product requirements from the developer's location or personal preferences. Read [context and specialization](references/context.md) before selecting specialized patterns.
 2. Read [routing and quality gates](references/workflows.md). Discover installed skills through the host's skill mechanism; load only the relevant specialist instructions. Never assume another skill is installed.
 3. Select the smallest sufficient workflow. Explain material assumptions and blockers; avoid asking for information already available.
 4. Carry forward requirements, evidence, decisions and acceptance criteria between stages. Do not duplicate planning or override higher-priority instructions or other engineering workflows.
