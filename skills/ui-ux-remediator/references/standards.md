@@ -1,9 +1,9 @@
 # Web Application UI/UX & User Interaction Standards
 
-Version 3.0 — technology-independent standard
+Version 3.1 — region-, industry-, domain- and technology-neutral standard
 
 ## 1. Purpose and governance
-Apply to the design, implementation and review of web applications. MUST denotes a required outcome; SHOULD denotes a recommended default with documented exceptions; MAY denotes optional capability. Apply only relevant patterns. Product requirements may override defaults, but not applicable accessibility, security, privacy or data integrity obligations. Record exceptions, rationale, owner and review date. Inspect existing patterns and reuse accessible components; preserve business rules and data contracts. Never fabricate data, progress or outcomes. Decorative icons are permitted; every interactive control MUST work as advertised.
+Apply to the design, implementation and review of web applications. MUST denotes a required outcome; SHOULD denotes a recommended default with documented exceptions; MAY denotes optional capability. Apply only relevant patterns. Establish audience, tasks, product domain, supported locales, devices, risk, existing technology and applicable obligations from evidence. Do not assume any country, industry, business model or implementation stack. Examples are illustrative, not mandatory features. Product requirements may override defaults, but not applicable accessibility, security, privacy or data integrity obligations. Record exceptions, rationale, owner and review date. Inspect existing patterns and reuse accessible components; preserve business rules and data contracts. Never fabricate data, progress or outcomes. Decorative icons are permitted; every interactive control MUST work as advertised.
 
 ## 2. Universal experience principles
 - Make system status, current context, available actions and consequences understandable.
@@ -61,7 +61,7 @@ Apply to the design, implementation and review of web applications. MUST denotes
 - Support combined filters, active filter indicators, clear/reset, meaningful defaults and pending versus applied state. Validate dependent selections. Avoid stale responses.
 - Provide saved views, multi-column sorting and shareable state when justified and safe. Preserve context during drill-down. Exports must clearly reflect applied scope and ordering.
 
-## 11. Data tables, grids and reporting
+## 11. Data tables, grids and reporting (where applicable)
 - Provide meaningful headers, units, consistent numeric alignment, sorting state, accessible row/column relationships and appropriate pagination or incremental loading.
 - Distinguish row navigation, selection and editing. Show selected count and scope; distinguish select page from select all matching records. Revalidate selection before consequential bulk actions.
 - Support grouping, group counts, subtotals, per-group and global expansion where useful. Distinguish page totals from full dataset totals.
@@ -74,13 +74,13 @@ Apply to the design, implementation and review of web applications. MUST denotes
 - Provide clear titles, labelled actions and accessible names. Modal focus stays within the modal and returns to a logical location on close. Nonmodal overlays must not trap focus.
 - Escape and outside dismissal should work when safe; protect unsaved work. Avoid nested overlays and off-screen content. Provide keyboard/touch alternatives to hover.
 
-## 13. Record lifecycle and workflows
+## 13. Record lifecycle and workflows (where applicable)
 - Define allowed transitions and available actions by record status, permissions and business rules. Distinguish draft, submitted, approved, rejected, archived and other applicable states.
 - Provide appropriate create, view, edit, duplicate, archive, restore and delete patterns. Clarify whether duplication includes related data.
 - Show current workflow stage, pending responsibility, history, permitted next steps and consequences. Support reasons, comments, reassignment and escalation where required.
 - For concurrent editing, detect conflicts when integrity requires it; preserve work and provide safe reload, compare or merge options. Never silently overwrite protected changes.
 
-## 14. Long-running operations, files and bulk work
+## 14. Long-running operations, files and bulk work (where applicable)
 - Show queued/running/completed/failed/cancelled status and actual progress where known. Support cancellation only if meaningful; explain whether partial work remains.
 - Provide completion summaries and identify successful, failed and skipped items. Retry only eligible failures without duplicating successful work. Provide authorized error reports.
 - Explain file types, limits, counts, upload progress, scanning status, duplicates, previews, removal and safe retry. Provide a file picker alternative to drag-and-drop.
@@ -102,8 +102,10 @@ Apply to the design, implementation and review of web applications. MUST denotes
 - Use consistent plain-language terminology, sentence case where appropriate, specific action labels and actionable errors. Avoid blame, unexplained jargon and misleading urgency.
 - Support locale-specific dates, time zones, currencies, number separators, pluralization, text expansion and right-to-left layouts when required. Distinguish zero, missing, unknown and not applicable.
 - Define units, precision and rounding by domain. Preserve canonical values and round only for presentation unless business rules require otherwise. Never double-scale.
-- Date presets MAY include Today, Yesterday, week/month/quarter/year to date, previous periods, rolling windows and custom ranges. Define inclusive boundaries, timezone and fiscal calendar where applicable.
-- Optional finance profile: Actuals, Thousands, Lakhs, Crores or other locale-appropriate scales for eligible monetary/base values only; do not scale percentages, ratios, counts, quantities, durations or per-unit rates by default. Optional 0/2 decimal preference for eligible values; preserve domain-required precision for rates, ratios and fractional quantities. These are not universal rules.
+- Date presets MAY include Today, Yesterday, week/month/quarter/year to date, previous periods, rolling windows and custom ranges. Define inclusive boundaries, time zone and applicable calendar or reporting-period rules.
+- Apply number scaling, precision, rounding and aggregation only where justified by data semantics and established product requirements. Label units and scope; do not impose fixed decimal counts or regional grouping conventions.
+- Do not assume a country, language, currency, time zone, calendar, measurement system, name/address structure, telephone format, workweek or text direction. Use supported locales and user preferences; preserve existing conventions when requirements are unknown and document material assumptions.
+- Apply specialized workflows, terminology and jurisdiction-specific obligations only when established by the application context. Do not introduce them merely because examples appear in guidance.
 
 ## 18. Authentication, privacy and trust
 - Provide clear sign-in, recovery, MFA, sign-out, session expiry and access-denied flows. Preserve unfinished work and intended destination only where secure and permitted.
